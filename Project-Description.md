@@ -6,7 +6,7 @@ Create an end-to-end Java Application to manage a coupon system (e.g. Groupon).
 
 ## Back End
 
-Buit a multi-layered application using OOP principles which included a ConnectionPool to establish and manage JDBC connections for CRUD sql actions in Apache Derby Database. Three facades which incorporated the business logic of different types of clients (Admin, Company, Customer) were created to access the Coupon System which was created using the Singleton design pattern. A cleanup thread was also used to run once daily discarding expired coupons from the system.
+Built a multi-layered application using OOP principles which included a ConnectionPool to establish and manage JDBC connections for CRUD SQL actions in Apache Derby Database. Three facades which incorporated the business logic of different types of clients (Admin, Company, Customer) were created to access the Coupon System which was created using the Singleton design pattern. A cleanup thread was also used to run once daily discarding expired coupons from the system.
 
 ## Web Services
 
