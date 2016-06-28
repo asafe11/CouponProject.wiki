@@ -1,4 +1,4 @@
-Welcome to the Coupons Web Project Description
+please view the code for this project in the code tab on the left.
 
 ## Goal
 
