@@ -10,7 +10,7 @@ Buit a multi-layered application using OOP principles which included a Connectio
 
 ## Web Services
 
-The different clients were exposed to the web through web services and Jersey servlet to handle the AJAX http requests. The unique facade was placed on the session and a Session Web Filter was also put in place to protect against unauthorized access. Wrapper Classes to encapsulates information from the front-end user and Uploading and downloading images services were created too.
+The different clients were exposed to the web through web services and Jersey servlet to handle the AJAX http requests. The unique facade was placed on the session and a Session Web Filter was also put in place to protect against unauthorized access. Wrapper Classes to encapsulate information from the front-end user and Uploading and downloading images services were created too.
 
 ## Front End
 
