@@ -14,7 +14,7 @@ The different clients were exposed to the web through web services and Jersey se
 
 ## Front End
 
-The templates were written in HTML using Bootstrap and the controller was written in AngularJS using AJAX to create a Single Page Application.
+The templates were written in HTML using Bootstrap and the connection between the Web and the Services was done using AngularJS and AJAX to create a Single Page Application.
 
 ## J2EE
 
